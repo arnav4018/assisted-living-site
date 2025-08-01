@@ -1,0 +1,153 @@
+
+/* style.css for Assisted Living Website */
+
+:root {
+  --primary: #6e4b3a;
+  --accent: #f4a261;
+  --background: #fffaf5;
+  --text: #333;
+  --soft-blue: #a8dadc;
+  --sage: #b2c2b4;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+}
+
+.dark-mode header,
+.dark-mode footer {
+  background-color: #2d2d2d;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 1.2rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: var(--soft-blue);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin: 1rem 0.5rem;
+  padding: 0.8rem 1.6rem;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05);
+  background-color: #e76f51;
+}
+
+.about,
+.form-section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+iframe {
+  width: 100%;
+  max-width: 600px;
+  height: 600px;
+  border: none;
+  margin-top: 1rem;
+}
+
+footer {
+  background-color: var(--primary);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+#dark-toggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 999;
+  transition: background-color 0.3s;
+}
+
+#dark-toggle:hover {
+  background-color: #e76f51;
+}
+
+@media screen and (max-width: 768px) {
+  header,
+  .hero,
+  .about,
+  .form-section {
+    padding: 2rem 1rem;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 0.5rem;
+  }
+}
+
+/* AOS animations customization */
+[data-aos] {
+  transition-property: transform, opacity;
+  transition-duration: 1s;
+  transition-timing-function: ease-out;
+}
+
+/* Icon styling (if using SVG or Feather icons) */
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
